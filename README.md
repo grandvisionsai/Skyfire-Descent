@@ -20,7 +20,7 @@ Every frame is rendered programmatically in headless Chrome and piped into `ffmp
 
 ## How It Was Made
 
-Written by **Claude Sonnet 5.5** in Claude Code, over two days, with human direction and feedback on each cut.
+Written by **Claude Sonnet** in Claude Code, over two days, with human direction and feedback on each cut.
 
 1. A first 54 s one-take chase.
 2. An 80 s director's cut with 24 shots.
@@ -36,7 +36,7 @@ Work was split between parallel sub-agents (dragon animation, camera, effects, s
 | Output | 3.66 M | $36.60 |
 | Cache writes | 14.1 M | $40.95 |
 | Uncached input | 4 K | $0.01 |
-| **Claude Sonnet 5.5 total** | **628.5 M** | **$138.64** |
+| **Claude Sonnet total** | **628.5 M** | **$138.64** |
 | Cloud GPU rendering (Modal) | | $6.68 |
 | **Total build cost** | | **$145.32** |
 
