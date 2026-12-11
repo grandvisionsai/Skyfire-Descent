@@ -1,0 +1,8 @@
+node_modules/
+out/
+dist/
+check/
+board/
+__pycache__/
+*.mp4
+!skyfire_descent.mp4
